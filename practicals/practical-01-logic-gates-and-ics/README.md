@@ -38,9 +38,6 @@ To study logic gates, their standard 74xx IC numbers, and universal gates.
 - **Digital Signal Processing:** Filtering, modulation, and demodulation
 - **Communication Systems:** Encoding and decoding data in communication protocols
 
-## Cedar Logic Simulator Implementation
-1. Open **Cedar Logic Simulator** and create a new circuit (`.cdl`).
-2. From **Input and Output**, place **On/Off Toggle Switches** for inputs (`A`, `B`) and an **LED** for output (`Y`).
-3. From **Basic Gates**, place each gate one by one: `AND`, `OR`, `NOT` (Inverter), `NAND`, `NOR`, `XOR`, and `XNOR`.
-4. Wire inputs → gate → LED (click and drag between pins).
-5. Toggle `A` and `B` through `00`, `01`, `10`, `11` and verify the LED matches every truth table above.
+## Logisim Simulation File
+- **File:** [`practical-01-logic-gates.circ`](practical-01-logic-gates.circ) (Logisim 2.7.1)
+- **Subcircuit:** `main` — all 7 gates (`AND`, `OR`, `NOT`, `NAND`, `NOR`, `XOR`, `XNOR`) side-by-side with labeled input pins and LEDs.

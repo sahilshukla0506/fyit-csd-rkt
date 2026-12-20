@@ -79,10 +79,6 @@
 
 *(Blank circuit diagram boxes are provided on pages 7–10 of the PDF for drawing the minimized gate diagrams.)*
 
-## Cedar Logic Simulator Implementation
-1. Build **De Morgan's First Theorem** side-by-side:
-   - LHS: `OR` + `NOT` (or `NOR`) connected to an LED.
-   - RHS: invert `A` and `B` with `NOT` gates, feed into `AND`, connect to a second LED.
-   - Toggle `A`, `B` across `00`–`11` and confirm both LEDs match identically.
-2. Repeat for **De Morgan's Second Theorem** (`NAND` vs `A' + B'`).
-3. For expressions **(i)–(vii)**, build the minimized gate circuit using `On/Off Toggle Switches`, basic gates, and an `LED`, then verify its output matches the original expression.
+## Logisim Simulation File
+- **File:** [`practical-02-boolean-demorgans.circ`](practical-02-boolean-demorgans.circ) (Logisim 2.7.1)
+- **Subcircuits:** `demorgans_first_theorem`, `demorgans_second_theorem`, `expr_1_A_plus_BC`, `expr_2_A_plus_C`, `expr_3_B_plus_ABnCn`, `expr_4_simplified`, `expr_5_simplified`, `expr_6_and_7_AB`.
