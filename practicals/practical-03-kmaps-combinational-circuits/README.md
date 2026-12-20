@@ -32,3 +32,10 @@ Developed by **Maurice Karnaugh (1953)**, a K-map is a pictorial method for mini
 | **Quad** | Q2 (c) | `A'BC'D' + ABC'D' + A'BC'D + ABC'D` | `Y = BC'` | `A, D` |
 | **Quad** | Q2 (d) | `A'B'C'D + A'B'CD + AB'C'D + AB'CD` (wrap-around) | `Y = B'D` | `A, C` |
 | **Octet** | Q3 | All 8 cells where `A = 0` (`A'B'` and `A'B` rows) | `Y = A'` | `B, C, D` |
+
+## Cedar Logic Simulator Implementation
+1. Place `On/Off Toggle Switches` for the input variables (`A`, `B`, `C`, and `D` for 4-variable problems).
+2. For each K-map simplification problem, build **both**:
+   - The original SOP expression (using `NOT`, `AND`, `OR` gates) → LED 1.
+   - The minimized expression from the table above → LED 2.
+3. Test all input combinations (`8` rows for 3-variable, `16` rows for 4-variable) and confirm LED 1 and LED 2 always match.

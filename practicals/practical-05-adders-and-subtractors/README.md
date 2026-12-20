@@ -72,3 +72,12 @@ Subtracts three 1-bit values (`A` minuend, `B` subtrahend, `Bin` borrow-in).
 | 1 | 0 | 1 | 0 | 0 |
 | 1 | 1 | 0 | 0 | 0 |
 | 1 | 1 | 1 | 1 | 1 |
+
+## Cedar Logic Simulator Implementation
+1. Place `On/Off Toggle Switches` for inputs (`A`, `B`, and `Cin`/`Bin` for full circuits) and `LED`s for outputs (`Sum`/`Diff` and `Carry`/`Borrow`).
+2. Wire each circuit using basic gates:
+   - **Half Adder:** `1 XOR` (`Sum`), `1 AND` (`Carry`)
+   - **Full Adder:** `2 XOR` (`Sum`), `3 AND` + `1 OR` (`Carry`) — or `2 Half Adders + OR`
+   - **Half Subtractor:** `1 XOR` (`Diff`), `1 NOT` + `1 AND` (`Borrow`)
+   - **Full Subtractor:** `2 XOR` (`Diff`), `1 NOT` + `3 AND` + `1 OR` (`Bout`)
+3. Test every input combination and verify the LEDs match the truth tables above.

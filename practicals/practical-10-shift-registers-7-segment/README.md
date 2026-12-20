@@ -74,3 +74,14 @@ Open [`7_Seg_Driver.circ`](7_Seg_Driver.circ) in **Logisim** to simulate all 16 
 | **d** | 1 | 1 | 0 | 1 | 0 | 1 | 1 | 1 | 1 | 0 | 1 |
 | **E** | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 1 | 1 | 1 |
 | **F** | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 1 |
+
+## Cedar Logic Simulator Implementation
+1. **10(a) Shift Registers (SISO, SIPO, PIPO):**
+   - From **Flip Flops**, place 3 `D Flip-Flops` in series (`Q2`, `Q1`, `Q0`) connected to a shared **Clock** pulse.
+   - **SISO:** Feed data (`101`, one bit per clock) into the first `D` input via an `On/Off Toggle Switch`; connect an `LED` only to the final output `Q0`. Observe 5 clock pulses.
+   - **SIPO:** Same chain as SISO, with an `LED` connected to each output (`Q2`, `Q1`, `Q0`). Observe 3 clock pulses.
+   - **PIPO:** Give each `D` input its own `On/Off Toggle Switch` and each `Q` output its own `LED`. Load `101` in 1 clock pulse.
+2. **10(b) 7-Segment Display Driver:**
+   - Place 4 `On/Off Toggle Switches` (`A`, `B`, `C`, `D`) and a **7-Segment / Hex display** component from **Input and Output**.
+   - Implement the combinational logic for segments `a`–`g` using the truth table above (also in [`truth-table.xlsx`](truth-table.xlsx)) with **Basic Gates** and verify digits `0`–`F`.
+   - *(Note: The bundled [`7_Seg_Driver.circ`](7_Seg_Driver.circ) file is a supplementary Logisim circuit for reference only—Cedar Logic uses `.cdl` files.)*

@@ -86,3 +86,10 @@
 | 1 | 1 | 0 | 1 | 0 | 0 | **1** | 0 | 0 | 0 | 0 | 0 |
 | 1 | 1 | 1 | 0 | 0 | **1** | 0 | 0 | 0 | 0 | 0 | 0 |
 | 1 | 1 | 1 | 1 | **1** | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Cedar Logic Simulator Implementation
+1. **4:2 Encoder:** Place 4 `On/Off Toggle Switches` (`Y3`–`Y0`), 2 `OR` gates (`A1 = Y3 + Y2`, `A0 = Y3 + Y1`), and 2 `LED`s. Turn only one input `1` at a time to verify.
+2. **2:4 Decoder:** Place 2 switches (`A`, `B`), 2 `NOT` gates, 4 `AND` gates (`Q0`–`Q3`), and 4 `LED`s (or use the built-in decoder under **MUX and Decoder**).
+3. **4:1 & 8:1 MUX:** Use the `Mux` block(s) from **MUX and Decoder** (e.g., cascade `2x1 Mux` blocks or build with `AND`/`OR`/`NOT` gates), `On/Off Toggle Switches` for data and select lines, and 1 `LED` output.
+4. **1:4 & 1:8 DEMUX:** Build using `NOT` + `AND` gates (or decoder/demux blocks) with `Din` and select switches feeding 4 or 8 `LED`s.
+5. Verify every row of each truth table above.

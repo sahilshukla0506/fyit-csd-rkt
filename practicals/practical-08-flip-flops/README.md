@@ -83,3 +83,9 @@ Obtained by tying `J` and `K` inputs of a J-K flip-flop together.
 - Counters
 - Shift registers
 - Storage registers
+
+## Cedar Logic Simulator Implementation
+1. Open **Flip Flops** in the component palette and place the flip-flop under test (`D Flip-Flop`, `JK Flip-Flop`, `T Flip-Flop`, or build an `SR` latch/flip-flop using `NOR`/`NAND` gates or preset/clear inputs).
+2. Connect `On/Off Toggle Switches` to the data inputs (`S`/`R`, `J`/`K`, `D`, or `T`) and a **Clock** / pulse toggle to `CLK`.
+3. Connect `LED`s to `Q` and `Q'`.
+4. Toggle the inputs and pulse `CLK` to observe hold, set, reset, and toggle behavior against the characteristic tables above.

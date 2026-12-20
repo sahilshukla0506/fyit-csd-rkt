@@ -2,6 +2,10 @@
 
 Practical-only **Vocational Skill Course (VSC)** under **NEP** for **F.Y. B.Sc. IT — Semester I** at **RKT College**.
 
+> **Simulator Required:** All practicals (1–10) must be performed in **Cedar Logic Simulator** (`.cdl`).
+>
+> *(Some reference screenshots in the source PDFs and the supplementary `7_Seg_Driver.circ` file in Practical 10 were created in Logisim — recreate the equivalent circuits in Cedar Logic Simulator using the component guides inside each practical's `README.md`.)*
+
 ---
 
 ## Module PDFs (Diagrams & Printable Reference)
@@ -40,4 +44,5 @@ Practical-only **Vocational Skill Course (VSC)** under **NEP** for **F.Y. B.Sc. 
 
 ## Notes
 - Circuit diagrams are available inside the corresponding Module 1 and Module 2 PDFs linked from each practical's `README.md`.
-- **Practical 10(b)** includes the runnable Logisim file [`7_Seg_Driver.circ`](practicals/practical-10-shift-registers-7-segment/7_Seg_Driver.circ) and [`truth-table.xlsx`](practicals/practical-10-shift-registers-7-segment/truth-table.xlsx). Open `.circ` files with **Logisim** / **Logisim-evolution**.
+- **All practicals (1–10)** should be built and verified in **Cedar Logic Simulator** (save each circuit as a `.cdl` file).
+- **Practical 10(b)** also includes [`truth-table.xlsx`](practicals/practical-10-shift-registers-7-segment/truth-table.xlsx) and a supplementary Logisim reference file [`7_Seg_Driver.circ`](practicals/practical-10-shift-registers-7-segment/7_Seg_Driver.circ) (`.circ` is for Logisim, not Cedar Logic).

@@ -41,3 +41,14 @@ Use the inequality `N ≤ 2ⁿ`:
 | 8 | 1 | 0 | 0 | 0 | 8 |
 | 9 | 1 | 0 | 0 | 1 | 9 |
 | 10 | 0 | 0 | 0 | 0 | 0 (reset) |
+
+## Cedar Logic Simulator Implementation
+1. From **Flip Flops**, place 4 `T Flip-Flops` (or `JK Flip-Flops` with `J = K` tied together) labeled `Q0` (LSB) to `Q3` (MSB).
+2. Connect a common **Clock** source from **Input and Output** (or a manual toggle switch to step one pulse at a time).
+3. Wire the excitation logic from **Basic Gates**:
+   - `T0 = 1` (tie to constant logic `1` / high switch)
+   - `T1 = Q3' · Q0` (`AND` gate)
+   - `T2 = Q1 · Q0` (`AND` gate)
+   - `T3 = Q3 · Q0 + Q2 · Q1 · Q0` (`AND` + `OR` gates)
+4. Connect `LED`s (or a **4-bit LED / Hex display**) to `Q3 Q2 Q1 Q0`.
+5. Pulse the clock 10 times and verify the sequence cycles cleanly `0000` → `1001` → `0000`.

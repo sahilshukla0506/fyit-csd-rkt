@@ -71,3 +71,8 @@
 | 11 | 1 | 0 | 1 | 1 | 1 | 1 | 0 | 1 |
 | 9 | 1 | 0 | 0 | 1 | 1 | 1 | 1 | 0 |
 | 8 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
+
+## Cedar Logic Simulator Implementation
+1. **Binary-to-Gray:** Place 4 `On/Off Toggle Switches` (`B3`–`B0`), 3 `XOR` gates, and 4 `LED`s (`G3`–`G0`). Wire `G3 = B3`, `G2 = B3 ⊕ B2`, `G1 = B2 ⊕ B1`, `G0 = B1 ⊕ B0`.
+2. **Gray-to-Binary:** Place 4 `On/Off Toggle Switches` (`G3`–`G0`), 3 `XOR` gates, and 4 `LED`s (`B3`–`B0`). Wire `B3 = G3`, `B2 = B3 ⊕ G2`, `B1 = B2 ⊕ G1`, `B0 = B1 ⊕ G0` (note each `XOR` feeds the next).
+3. Step through all 16 combinations (`0000`–`1111`) and verify against the truth tables above.
